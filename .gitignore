@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.dat
+.vscode/
+*.tmp
+*.ese
+/C programe project/.git-backup/
